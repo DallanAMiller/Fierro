@@ -23,7 +23,7 @@ mesh_options:
 
 output_options:
     timer_output_level: thorough
-    output_file_format: state
+    output_file_format: viz_and_state
     graphics_time_step: 1.0
     mat_pt_field_outputs:
       - heat_flux
